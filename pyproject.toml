@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sidelightrec"
+version = "0.1.0"
+description = "Prefix-constrained long-tail reranking with per-user score budgets"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.optional-dependencies]
+benchmark = ["numpy>=1.26,<3"]
+
+[project.scripts]
+sidelightrec = "sidelight:main"
+
+[project.urls]
+Repository = "https://github.com/Lihuad421/SidelightRec"
+
+[tool.setuptools]
+py-modules = ["sidelight"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
