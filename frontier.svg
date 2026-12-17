@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="382" viewBox="0 0 1080 382" role="img" aria-labelledby="title desc">
+<title id="title">Long-tail share and nDCG versus score loss budget</title>
+<desc id="desc">Both panels use the same candidates. At 4 percent budget, tail share is 15.93 percent and nDCG is 0.2164.</desc>
+<rect x="0" y="0" width="1080" height="382" rx="20" fill="#F8F6EF"/>
+<text x="38" y="45" font-size="17" fill="#545A65" text-anchor="start" font-family="Consolas, monospace" font-weight="700">MOVIELENS 1M    /    TOP 10</text>
+<text x="38" y="88" font-size="33" fill="#1C2B30" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700">More space for the tail comes at a ranking cost</text>
+<text x="46" y="132" font-size="22" fill="#077462" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700">Long-tail share</text>
+<path d="M46 170 h458" fill="none" stroke="#D8DBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46 221 h458" fill="none" stroke="#D8DBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46 272 h458" fill="none" stroke="#D8DBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M66 264.62 L147 259.85 L228 252.38 L309 229.80 L390 207.00 L471 176.73" fill="none" stroke="#077462" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="66" cy="264.618464" r="5" fill="#667277"/>
+<text x="66" y="252.61846400000002" font-size="17" fill="#586367" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">1.8%</text>
+<text x="66" y="303" font-size="17" fill="#41505A" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500">EASE</text>
+<circle cx="147" cy="259.853432" r="5" fill="#077462"/>
+<text x="147" y="247.853432" font-size="17" fill="#077462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">3.0%</text>
+<text x="147" y="303" font-size="17" fill="#41505A" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500">0.5%</text>
+<circle cx="228" cy="252.378464" r="5" fill="#077462"/>
+<text x="228" y="240.378464" font-size="17" fill="#077462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">4.8%</text>
+<text x="228" y="303" font-size="17" fill="#41505A" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500">1%</text>
+<circle cx="309" cy="229.79852" r="5" fill="#077462"/>
+<text x="309" y="217.79852" font-size="17" fill="#077462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">10.3%</text>
+<text x="309" y="303" font-size="17" fill="#41505A" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500">2%</text>
+<circle cx="390" cy="207.000296" r="5" fill="#077462"/>
+<text x="390" y="195.000296" font-size="17" fill="#077462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">15.9%</text>
+<text x="390" y="303" font-size="17" fill="#41505A" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500">4%</text>
+<circle cx="471" cy="176.727512" r="5" fill="#077462"/>
+<text x="471" y="164.727512" font-size="17" fill="#077462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">23.4%</text>
+<text x="471" y="303" font-size="17" fill="#41505A" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500">8%</text>
+<text x="581" y="132" font-size="22" fill="#A34228" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700">nDCG@10</text>
+<path d="M581 170 h458" fill="none" stroke="#D8DBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M581 221 h458" fill="none" stroke="#D8DBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M581 272 h458" fill="none" stroke="#D8DBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M601 176.40 L682 179.70 L763 185.08 L844 203.60 L925 228.24 L1006 265.91" fill="none" stroke="#A34228" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="601" cy="176.3988" r="5" fill="#667277"/>
+<text x="601" y="164.3988" font-size="17" fill="#586367" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">0.2241</text>
+<text x="601" y="303" font-size="17" fill="#41505A" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500">EASE</text>
+<circle cx="682" cy="179.69680000000005" r="5" fill="#A34228"/>
+<text x="682" y="167.69680000000005" font-size="17" fill="#A34228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">0.2236</text>
+<text x="682" y="303" font-size="17" fill="#41505A" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500">0.5%</text>
+<circle cx="763" cy="185.08239999999998" r="5" fill="#A34228"/>
+<text x="763" y="173.08239999999998" font-size="17" fill="#A34228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">0.2228</text>
+<text x="763" y="303" font-size="17" fill="#41505A" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500">1%</text>
+<circle cx="844" cy="203.59879999999998" r="5" fill="#A34228"/>
+<text x="844" y="191.59879999999998" font-size="17" fill="#A34228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">0.2201</text>
+<text x="844" y="303" font-size="17" fill="#41505A" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500">2%</text>
+<circle cx="925" cy="228.23520000000005" r="5" fill="#A34228"/>
+<text x="925" y="216.23520000000005" font-size="17" fill="#A34228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">0.2164</text>
+<text x="925" y="303" font-size="17" fill="#41505A" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500">4%</text>
+<circle cx="1006" cy="265.914" r="5" fill="#A34228"/>
+<text x="1006" y="253.914" font-size="17" fill="#A34228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">0.2109</text>
+<text x="1006" y="303" font-size="17" fill="#41505A" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500">8%</text>
+<path d="M530 118 V310" fill="none" stroke="#DCDBD4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="540" y="351" font-size="18" fill="#405350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400">Allowed score loss at every prefix    /    1,310 user-window pairs</text>
+</svg>
